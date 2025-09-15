@@ -1,0 +1,163 @@
+.home,
+.home * {
+  box-sizing: border-box;
+}
+.home {
+  background: #ffffff;
+  height: 1024px;
+  position: relative;
+  overflow: hidden;
+}
+.bg {
+  background: #fffafa;
+  width: 1440px;
+  height: 1024px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+}
+.main-menu {
+  background: #00b5fc !important;
+  width: 1440px;
+  height: 50px;
+  position: absolute;
+  left: 0px;
+  top: 39px;
+  overflow: hidden;
+}
+.jiabin-qiu {
+  text-align: left;
+  font-family: "Montserrat-Bold", sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  position: absolute;
+  left: 0px;
+  top: 18px;
+  width: 288px;
+  height: 51px;
+}
+.jiabin-qiu-span {
+  color: #ffffff;
+}
+.jiabin-qiu-span2 {
+  color: #fffdfd;
+}
+.frame-1 {
+  padding: 9px 0px 9px 0px;
+  display: flex;
+  flex-direction: row;
+  gap: 67px;
+  align-items: center;
+  justify-content: flex-start;
+  position: absolute;
+  left: 947px;
+  top: 25px;
+  overflow: hidden;
+}
+.home2 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Montserrat-Bold", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  position: relative;
+  width: 97px;
+  height: 32px;
+}
+.about {
+  color: #fffbfb;
+  text-align: left;
+  font-family: "Montserrat-Bold", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  position: relative;
+  width: 81px;
+  height: 22px;
+}
+.contact {
+  color: #fffdfd;
+  text-align: left;
+  font-family: "Montserrat-Bold", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  position: relative;
+  width: 92px;
+  height: 27px;
+}
+.hero-section {
+  width: 1071px;
+  height: 458px;
+  position: absolute;
+  left: 188px;
+  top: 224px;
+  overflow: hidden;
+}
+.today-let-s-create-a-sample-website-design-in-figma-and-export-its-corresponding-html-and-css-codes {
+  color: #000000;
+  text-align: center;
+  font-family: "Montserrat-Bold", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  text-transform: uppercase;
+  position: absolute;
+  left: 120px;
+  top: 144px;
+  width: 845px;
+  height: 63px;
+}
+.jiabin-s-website-design {
+  color: #000000;
+  text-align: center;
+  font-family: "Montserrat-Bold", sans-serif;
+  font-size: 52px;
+  font-weight: 700;
+  text-transform: uppercase;
+  position: absolute;
+  left: 0px;
+  top: 81px;
+  width: 1099px;
+  height: 63px;
+}
+.frame-2 {
+  background: #05f7ff;
+  border-radius: 40px;
+  width: 206px;
+  height: 50px;
+  position: absolute;
+  left: 434px;
+  top: 398px;
+  overflow: hidden;
+}
+.login {
+  color: #000000;
+  text-align: center;
+  font-family: "Montserrat-Bold", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  position: absolute;
+  left: 43px;
+  top: 10px;
+  width: 125px;
+  height: 29px;
+}
+.footer {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left: 473px;
+  top: 816px;
+  overflow: hidden;
+}
+.jiabin-qiu-university-of-maryland-fall-2025 {
+  color: #000000;
+  text-align: center;
+  font-family: "Montserrat-Bold", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  position: relative;
+}
